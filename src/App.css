@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@200;300;400;500;600;700;800&family=NunitoSans:ital,wght@0,100..900;1,100..900&display=swap" );
+*{
+  font-family: "Roboto Condensed",sans-serif ;
+}
+body{
+  margin:0;
+  padding:0;
+  background-color:#2f3640 ;
+  width: 100vw;
+  height:100vh;
+  display:flex;
+  justify-content: center;
+  align-items:center ;
+  
+}
+.container{
+  width:350px;
+  padding:20px;
+  background-color:#1faccf;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  
+}
+
+.input-container{
+  width:100%;
+  display:flex;
+  align-items:center;
+  border:2px solid #0d1617;
+  border-radius: 10px;
+  overflow: hidden;
+  
+}
+.cityInput{
+  flex-grow:1;
+  border:none;
+  height: 30px;
+  outline:none;
+  padding:10px;
+  font-size:16px;
+}
+.searchIcon{
+  padding:10px;
+  cursor:pointer;
+  height:30px;
+}
+
+.search-icon img{
+  margin-top: 5px;
+}
+
+.image{
+  text-align: center;
+  height:150px;
+  margin-bottom: 10px;
+}
+
+.image img{
+  width:160px;
+  height:160px;
+}
+
+.temp,
+.location,
+.country{
+  margin-top:5px;
+  font-size:35px;
+  color:#333;
+  text-transform: uppercase;
+  text-align:center;
+}
+
+.temp{
+  font-weight: 500;
+}
+
+.location{
+  font-weight: 400;
+  color:#ff5500;
+  font-size:40px;
+}
+
+.country{
+  font-size:18px;
+  font-weight: 500;
+  color:#ffffff;
+  
+}
+
+.cord{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  margin-top:10px;
+  text-align: center;
+}
+
+.cord div{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  padding:10px;
+}
+
+.cord div span {
+  font-size:14px;
+}
+.humidity-percent,
+.wind-percent
+.cord div span:nth-child(2){
+  font-size:18px;
+  font-weight:bold;
+  color:#000000;
+  padding-top:5px;
+}
+
+.data-container{
+  display:flex;
+  justify-content:space-between;
+  margin-top: 20px;
+  
+}
+
+.element{
+  text-align:center ;
+}
+
+.icon{
+  width:50px;
+  height:50px;
+}
+.text{
+  font-size:13px;
+  color:#000;
+}
+.copyright{
+  text-align:center;
+  margin-top:14px;
+  color:#000;
+  font-size:13px;
+}
+
+.copyright span{
+  color:rgb(238, 101, 226);
+}
+
+.error-message,
+.not-found-message,
+.loading-text{
+  margin-top: 10px;
+  color:darkred;
+  font-size:25px;
+  text-align:center ;
+  font-weight: 400;
+}

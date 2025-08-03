@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Weather App Icons</title>
+</head>
+<body>
+    <h2>Weather App Icon Generator</h2>
+    <p>Copy the canvas content and save as PNG files:</p>
+    
+    <!-- 192x192 Icon -->
+    <h3>192x192 Icon:</h3>
+    <canvas id="icon192" width="192" height="192" style="border: 1px solid #ccc;"></canvas>
+    <br><button onclick="downloadIcon('icon192', 'weather-icon-192.png')">Download 192x192</button>
+    
+    <!-- 512x512 Icon -->
+    <h3>512x512 Icon:</h3>
+    <canvas id="icon512" width="512" height="512" style="border: 1px solid #ccc;"></canvas>
+    <br><button onclick="downloadIcon('icon512', 'weather-icon-512.png')">Download 512x512</button>
+
+    <script>
+        function createIcon(canvasId, size) {
+            const canvas = document.getElementById(canvasId);
+            const ctx = canvas.getContext('2d');
+            
+            // Background
+            ctx.fillStyle = '#2196F3';
+            ctx.fillRect(0, 0, size, size);
+            
+            // Sun
+            ctx.fillStyle = '#FFD700';
+            ctx.beginPath();
+            ctx.arc(size * 0.3, size * 0.3, size * 0.15, 0, 2 * Math.PI);
+            ctx.fill();
+            
+            // Cloud
+            ctx.fillStyle = '#FFFFFF';
+            ctx.beginPath();
+            ctx.arc(size * 0.6, size * 0.5, size * 0.12, 0, 2 * Math.PI);
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(size * 0.7, size * 0.5, size * 0.15, 0, 2 * Math.PI);
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(size * 0.65, size * 0.4, size * 0.1, 0, 2 * Math.PI);
+            ctx.fill();
+            
+            // Text
+            ctx.fillStyle = '#FFFFFF';
+            ctx.font = `bold ${size * 0.08}px Arial`;
+            ctx.textAlign = 'center';
+            ctx.fillText('WEATHER', size * 0.5, size * 0.8);
+        }
+        
+        function downloadIcon(canvasId, filename) {
+            const canvas = document.getElementById(canvasId);
+            const link = document.createElement('a');
+            link.download = filename;
+            link.href = canvas.toDataURL();
+            link.click();
+        }
+        
+        // Create icons when page loads
+        createIcon('icon192', 192);
+        createIcon('icon512', 512);
+    </script>
+</body>
+</html>
